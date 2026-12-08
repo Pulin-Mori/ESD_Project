@@ -63,7 +63,7 @@ ESD Project/
 Verify the Admin (`[Your_admin_email_id]` -> `Admin` department) and Normal User (`[Your_client_email_id]` -> `CSE` department) emails in `insert_academic_erp.sql`, then run:
 
 ```powershell
-cd "d:\IIIT Bangalore\Sem-1\Enterprise Software development\ESD Project\backend\src\main\resources\sql"
+cd "~\ESD Project\backend\src\main\resources\sql"
 
 mysql -u root -p -e "SOURCE create_academic_erp.sql"
 mysql -u root -p -e "SOURCE alter_academic_erp.sql"
@@ -74,14 +74,14 @@ mysql -u root -p -e "SOURCE insert_academic_erp.sql"
 
 **Terminal 1 — Spring Boot Backend (`http://localhost:8080`):**
 ```powershell
-cd "d:\IIIT Bangalore\Sem-1\Enterprise Software development\ESD Project\backend"
+cd "~\ESD Project\backend"
 mvn spring-boot:run
 ```
 *(Note: If the backend was already running before code updates, stop it with `Ctrl+C` and re-run `mvn spring-boot:run` so the new endpoints load.)*
 
 **Terminal 2 — React Frontend (`http://localhost:5173`):**
 ```powershell
-cd "d:\IIIT Bangalore\Sem-1\Enterprise Software development\ESD Project\frontend"
+cd "~\ESD Project\frontend"
 npm run dev
 ```
 
