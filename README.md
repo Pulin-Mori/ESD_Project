@@ -60,7 +60,7 @@ ESD Project/
 2. Set your MySQL password and Google OAuth credentials in `backend/src/main/resources/application.properties`.
 
 ### Step 2: Run the 3 SQL Scripts in Order
-Verify the Admin (`pulin.mori1@gmail.com` -> `Admin` department) and Normal User (`pulin.mori2@gmail.com` -> `CSE` department) emails in `insert_academic_erp.sql`, then run:
+Verify the Admin (`[Your_admin_email_id]` -> `Admin` department) and Normal User (`[Your_client_email_id]` -> `CSE` department) emails in `insert_academic_erp.sql`, then run:
 
 ```powershell
 cd "d:\IIIT Bangalore\Sem-1\Enterprise Software development\ESD Project\backend\src\main\resources\sql"
